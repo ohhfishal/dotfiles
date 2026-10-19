@@ -1,4 +1,4 @@
-{ config, pkgs, pkgs-unstable, user,  ... }@inputs: {
+{ pkgs, pkgs-unstable, user,  ... }@inputs: {
   imports = [
     inputs.zen-browser.homeModules.twilight
     inputs.nixvim.homeModules.nixvim
@@ -213,6 +213,7 @@
     v = "nvim";
     config = "cd $HOME/config";
     notes = "cd $NOTES";
+    dev = "cd $DEV";
     documents = "cd $DOCUMENTS";
   };
 
@@ -222,6 +223,7 @@
     NOTES = "$HOME/notes";
     DOCUMENTS = "$HOME/Documents";
     DOWNLOADS = "$HOME/Downloads";
+    DEV = "$HOME/dev";
     NIX_SHELL_PRESERVE_PROMPT = 1;
     MANPAGER = "bat -plman";
   };

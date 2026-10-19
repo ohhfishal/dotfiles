@@ -28,6 +28,7 @@ in
     autoLoad = true;
     servers.basedpyright.enable = true;
     servers.nixd.enable = true;
+    servers.clojure_lsp.enable = true;
   };
 
   plugins.lualine.enable = true;
