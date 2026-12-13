@@ -13,6 +13,9 @@
   home.packages = [
     # Dev packages
     pkgs-unstable.go
+    pkgs.clojure
+    pkgs.python311
+
     pkgs.tmux
     pkgs.tree
     pkgs.xclip
@@ -22,12 +25,20 @@
     pkgs.gnumake
     pkgs.gcc
     pkgs.jq
-    pkgs.python311
     pkgs.fzf
     pkgs.fastfetch
 
+
     pkgs.starship
     # pkgs.lazyjj
+
+    # C# Gamedev stuff
+    pkgs.jetbrains.rider # Unfree
+    pkgs.godot_4_5
+    pkgs.godot_4_5-mono
+    pkgs.dotnetCorePackages.dotnet_10.sdk
+    pkgs.dotnetCorePackages.dotnet_10.aspnetcore
+    pkgs.powershell
 
     # General use packages
     pkgs.scrcpy
@@ -226,6 +237,7 @@
     DEV = "$HOME/dev";
     NIX_SHELL_PRESERVE_PROMPT = 1;
     MANPAGER = "bat -plman";
+    DOTNET_ROOT = "${pkgs.dotnetCorePackages.dotnet_10.sdk}/share/dotnet";
   };
 
   # This value determines the Home Manager release that your configuration is

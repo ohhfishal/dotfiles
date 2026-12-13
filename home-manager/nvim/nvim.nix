@@ -29,6 +29,7 @@ in
     servers.basedpyright.enable = true;
     servers.nixd.enable = true;
     servers.clojure_lsp.enable = true;
+    servers.csharp_ls.enable = true;
   };
 
   plugins.lualine.enable = true;
@@ -67,6 +68,8 @@ in
       close_if_last_window = true;
     };
   };
+
+  plugins.conjure.enable = true;
 
   # Top file selector + plugin deps
   plugins.bufferline = {

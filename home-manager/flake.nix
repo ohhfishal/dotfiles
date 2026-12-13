@@ -23,7 +23,7 @@
   outputs = { nixpkgs, nixpkgs-unstable, home-manager, zen-browser, nixvim, ... }:
     let
       system = "x86_64-linux";
-      unfree = ["obsidian"];
+      unfree = ["obsidian" "rider"];
       pkgs = import nixpkgs {
         inherit system;
         config.allowUnfreePredicate = (pkg:

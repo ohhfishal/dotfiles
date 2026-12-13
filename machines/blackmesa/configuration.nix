@@ -94,6 +94,11 @@
   programs.zsh.enable = true;
   programs.steam.enable = true;
   programs.obs-studio.enable = true;
+  programs.nix-ld.enable = true;
+  programs.nix-ld.libraries = [
+    pkgs.stdenv.cc.cc
+    #pkgs.stdenv.cc.cc.lib
+  ];
 
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
