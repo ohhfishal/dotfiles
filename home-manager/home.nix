@@ -78,6 +78,13 @@
     ".config/eza/theme.yaml" = {
       source = ./themes/eza/one_dark.yaml;
     };
+    ".clojure/.cljconf" = {
+      source = ./sources/cljconf;
+      recursive = true;
+    };
+    ".clojure/deps.edn" = {
+      source = ./sources/clojure/deps.edn;
+    };
   };
 
   programs.git = {
